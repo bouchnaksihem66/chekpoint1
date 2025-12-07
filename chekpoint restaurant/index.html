@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gourmet Haven - Restaurant</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">
+                <i class="fas fa-utensils"></i> Gourmet Haven
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#menu">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay">
+            <div class="container h-100 d-flex align-items-center justify-content-center">
+                <div class="text-center text-white">
+                    <h1 class="display-3 fw-bold mb-4">Welcome to Gourmet Haven</h1>
+                    <p class="lead mb-4">Experience Culinary Excellence</p>
+                    <button class="btn btn-danger btn-lg">Explore Menu</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-5 bg-light">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="display-4 fw-bold mb-2">Our Menu</h2>
+                    <p class="text-muted fs-5">Discover our signature dishes crafted with love</p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <!-- Menu Item 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 menu-card shadow-sm">
+                        <img src="images/steak.jpg" class="card-img-top" alt="Premium Steak">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Premium Steak</h5>
+                            <p class="card-text text-muted">Succulent grilled steak cooked to perfection with herbs and premium sauce.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0 text-danger">75 د.ت</span>
+                                <button class="btn btn-outline-danger btn-sm">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 menu-card shadow-sm">
+                        <img src="images/steak.jpg" class="card-img-top" alt="Grilled Steak">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Grilled Steak</h5>
+                            <p class="card-text text-muted">Juicy grilled steak served with roasted vegetables and savory sauce.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0 text-danger">102 د.ت</span>
+                                <button class="btn btn-outline-danger btn-sm">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 menu-card shadow-sm">
+                        <img src="images/pasta.jpg" class="card-img-top" alt="Delicious Pasta">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Delicious Pasta</h5>
+                            <p class="card-text text-muted">Homemade pasta with authentic Italian sauce and fresh ingredients.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0 text-danger">53 د.ت</span>
+                                <button class="btn btn-outline-danger btn-sm">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 4 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 menu-card shadow-sm">
+                        <img src="images/chicken.jpg" class="card-img-top" alt="Grilled Chicken">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Grilled Chicken</h5>
+                            <p class="card-text text-muted">Tender grilled chicken breast with herbs and aromatic spices.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0 text-danger">90 د.ت</span>
+                                <button class="btn btn-outline-danger btn-sm">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 5 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 menu-card shadow-sm">
+                        <img src="images/salad.jpg" class="card-img-top" alt="Fresh Salad">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Fresh Salad</h5>
+                            <p class="card-text text-muted">Crisp vegetables with fresh greens, dressed with our signature vinaigrette.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0 text-danger">84 د.ت</span>
+                                <button class="btn btn-outline-danger btn-sm">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 6 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 menu-card shadow-sm">
+                        <img src="images/vegan.jpg" class="card-img-top" alt="Vegan Delight">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Vegan Delight</h5>
+                            <p class="card-text text-muted">Delicious vegan dish with fresh organic vegetables and plant-based ingredients.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0 text-danger">59 د.ت</span>
+                                <button class="btn btn-outline-danger btn-sm">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-6">
+                    <img src="images/restaurant.jpg" alt="Restaurant Interior" class="img-fluid rounded shadow">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="display-4 fw-bold mb-4">About Gourmet Haven</h2>
+                    <p class="fs-5 text-muted mb-3">
+                        Welcome to Gourmet Haven, where culinary artistry meets exceptional hospitality. Since 2010, we've been 
+                        dedicated to providing our guests with an unforgettable dining experience.
+                    </p>
+                    <p class="fs-5 text-muted mb-3">
+                        Our award-winning chef brings together the finest ingredients from around the world, crafting dishes that 
+                        celebrate bold flavors and innovative techniques. Every plate that leaves our kitchen tells a story of 
+                        passion, precision, and pride.
+                    </p>
+                    <p class="fs-5 text-muted mb-4">
+                        From intimate dinners to grand celebrations, we create memorable moments. Our warm, welcoming atmosphere 
+                        combined with impeccable service makes Gourmet Haven the perfect destination for any occasion.
+                    </p>
+                    <button class="btn btn-danger btn-lg">Make a Reservation</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="display-4 fw-bold mb-2">Get In Touch</h2>
+                    <p class="text-muted fs-5">We'd love to hear from you. Send us a message!</p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <!-- Contact Form -->
+                <div class="col-lg-8">
+                    <form class="contact-form p-4 bg-white rounded shadow-sm">
+                        <div class="mb-3">
+                            <label for="name" class="form-label fw-bold">Full Name</label>
+                            <input type="text" class="form-control form-control-lg" id="name" placeholder="Enter your name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label fw-bold">Email Address</label>
+                            <input type="email" class="form-control form-control-lg" id="email" placeholder="Enter your email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="subject" class="form-label fw-bold">Subject</label>
+                            <input type="text" class="form-control form-control-lg" id="subject" placeholder="How can we help?" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label fw-bold">Message</label>
+                            <textarea class="form-control form-control-lg" id="message" rows="5" placeholder="Your message here..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-danger btn-lg w-100">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-lg-4">
+                    <div class="bg-white p-4 rounded shadow-sm mb-4">
+                        <h5 class="fw-bold mb-3">
+                            <i class="fas fa-map-marker-alt text-danger me-2"></i>Address
+                        </h5>
+                        <p class="text-muted">123 Culinary Lane<br>Gastro City, GC 12345<br>United States</p>
+                    </div>
+                    <div class="bg-white p-4 rounded shadow-sm mb-4">
+                        <h5 class="fw-bold mb-3">
+                            <i class="fas fa-phone text-danger me-2"></i>Phone
+                        </h5>
+                        <p class="text-muted">(555) 123-4567</p>
+                    </div>
+                    <div class="bg-white p-4 rounded shadow-sm mb-4">
+                        <h5 class="fw-bold mb-3">
+                            <i class="fas fa-clock text-danger me-2"></i>Hours
+                        </h5>
+                        <p class="text-muted">
+                            Mon - Thu: 5:00 PM - 11:00 PM<br>
+                            Fri - Sat: 5:00 PM - 12:00 AM<br>
+                            Sunday: 5:00 PM - 10:00 PM
+                        </p>
+                    </div>
+                    <div class="bg-white p-4 rounded shadow-sm">
+                        <h5 class="fw-bold mb-3">Follow Us</h5>
+                        <div class="d-flex gap-3">
+                            <a href="#" class="text-danger fs-5"><i class="fab fa-facebook"></i></a>
+                            <a href="#" class="text-danger fs-5"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="text-danger fs-5"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="text-danger fs-5"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">&copy; 2025 Gourmet Haven. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="#" class="text-white-50 text-decoration-none me-3">Privacy Policy</a>
+                    <a href="#" class="text-white-50 text-decoration-none me-3">Terms of Service</a>
+                    <a href="#" class="text-white-50 text-decoration-none">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,393 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Navigation Bar */
+.navbar {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    color: #dc3545 !important;
+}
+
+.navbar-brand i {
+    margin-right: 0.5rem;
+}
+
+.nav-link {
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #dc3545 !important;
+}
+
+/* Hero Section */
+.hero-section {
+    height: 500px;
+    background: url('images/restaurant.jpg') center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+}
+
+.hero-section h1 {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    animation: slideInDown 0.8s ease-out;
+}
+
+.hero-section p {
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+    animation: slideInUp 0.8s ease-out 0.2s backwards;
+}
+
+.hero-section button {
+    animation: slideInUp 0.8s ease-out 0.4s backwards;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-section button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(220, 53, 69, 0.3);
+}
+
+/* Menu Section */
+#menu {
+    padding: 60px 0;
+}
+
+.menu-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    overflow: hidden;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15) !important;
+}
+
+.menu-card img {
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.menu-card:hover img {
+    transform: scale(1.05);
+}
+
+.menu-card .card-title {
+    color: #dc3545;
+    margin-top: 0.5rem;
+}
+
+.menu-card .btn-outline-danger:hover {
+    background-color: #dc3545;
+    border-color: #dc3545;
+}
+
+/* About Us Section */
+#about {
+    padding: 60px 0;
+    background: #f8f9fa;
+}
+
+#about h2 {
+    color: #dc3545;
+    margin-bottom: 2rem;
+}
+
+#about img {
+    transition: transform 0.3s ease;
+}
+
+#about img:hover {
+    transform: scale(1.02);
+}
+
+#about p {
+    line-height: 1.8;
+    font-size: 1.1rem;
+}
+
+/* Contact Section */
+#contact {
+    padding: 60px 0;
+}
+
+#contact h2 {
+    color: #dc3545;
+    margin-bottom: 1rem;
+}
+
+.contact-form .form-control {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-form .form-control:focus {
+    border-color: #dc3545;
+    box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.25);
+}
+
+.contact-form .btn {
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.contact-form .btn:hover {
+    transform: translateY(-2px);
+}
+
+.contact-form .form-label {
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+/* Contact Info Box */
+.bg-white {
+    border-left: 4px solid #dc3545;
+    transition: transform 0.3s ease;
+}
+
+.bg-white:hover {
+    transform: translateX(5px);
+}
+
+.bg-white h5 {
+    color: #333;
+}
+
+.bg-white p {
+    font-size: 0.95rem;
+}
+
+/* Footer */
+footer {
+    background-color: #1a1a1a !important;
+    border-top: 3px solid #dc3545;
+}
+
+footer p {
+    font-size: 0.95rem;
+}
+
+footer a {
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #dc3545 !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-section {
+        height: 350px;
+    }
+
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+
+    .hero-section p {
+        font-size: 1rem;
+    }
+
+    .hero-section .btn {
+        font-size: 0.9rem;
+    }
+
+    #about {
+        padding: 40px 0;
+    }
+
+    #about img {
+        margin-bottom: 2rem;
+    }
+
+    #about h2 {
+        font-size: 2rem;
+    }
+
+    #contact {
+        padding: 40px 0;
+    }
+
+    .menu-card {
+        margin-bottom: 1.5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-section {
+        height: 300px;
+    }
+
+    .hero-section h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero-section p {
+        font-size: 0.9rem;
+    }
+
+    .display-4 {
+        font-size: 1.75rem;
+    }
+
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+
+    #contact .col-lg-8 {
+        margin-bottom: 2rem;
+    }
+}
+
+/* Animations */
+@keyframes slideInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Button Styles */
+.btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    font-weight: 600;
+}
+
+.btn-danger:hover {
+    background-color: #c82333;
+    border-color: #bd2130;
+}
+
+.btn-outline-danger {
+    color: #dc3545;
+    border-color: #dc3545;
+}
+
+.btn-outline-danger:hover {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    color: white;
+}
+
+/* Section Heading Styles */
+h2 {
+    position: relative;
+    padding-bottom: 1rem;
+}
+
+h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 4px;
+    background-color: #dc3545;
+    border-radius: 2px;
+}
+
+#contact h2::after {
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+#about h2::after {
+    left: 0;
+}
+
+#menu .col-12 h2::after {
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Card Shadow Effect */
+.card {
+    border: none;
+}
+
+/* Text Utility Classes */
+.text-danger {
+    color: #dc3545 !important;
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Accessibility */
+.btn:focus {
+    outline: 2px solid #dc3545;
+    outline-offset: 2px;
+}
+
+.form-control:focus {
+    border-color: #dc3545;
+}
+
+/* Social Icons */
+.fa-facebook,
+.fa-instagram,
+.fa-twitter,
+.fa-youtube {
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+a .fa-facebook:hover,
+a .fa-instagram:hover,
+a .fa-twitter:hover,
+a .fa-youtube:hover {
+    transform: scale(1.3);
+}
